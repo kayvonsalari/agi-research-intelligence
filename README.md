@@ -67,3 +67,11 @@ Supervisor → Planner → Discovery → Evaluation → Report
 ---
 
 *Part of Kayvon Salari's agentic AI portfolio. [kayvonsalari.github.io](https://kayvonsalari.github.io)*
+
+## How to run
+
+The code is in `MLS12_AI_Research_Multi_Agent_System.ipynb`.
+
+- The notebook was written for Google Colab (it installs its own packages in the first cells); open it there or in Jupyter and run the cells top to bottom.
+- Copy `config.example.json` to `config.json` next to the notebook and fill in your own keys. `config.json` is git-ignored. The notebook reads it from `/content/config.json`; change `CONFIG_PATH` if you run it elsewhere.
+- Papers are fetched live from arXiv, so no data files are needed.
